@@ -1,7 +1,7 @@
 {
   "name": "cairn-desktop",
   "productName": "Cairn",
-  "version": "0.1.0",
+  "version": "0.2.1",
   "description": "Cairn desktop app: a local-first Markdown notebook where notes are plain .md files.",
   "main": "main.js",
   "license": "MIT",
